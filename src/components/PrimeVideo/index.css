@@ -1,0 +1,30 @@
+/* Write your CSS here */
+.bg-prime-container {
+  min-height: 100vh;
+  background-color: #000000;
+  padding-bottom: 30px;
+}
+.prime-video-img {
+  width: 100%;
+}
+.movies-content-container {
+  margin: auto;
+  margin-bottom: 35px;
+  width: 90%;
+  padding: 10px;
+}
+.action-movies-text {
+  font-size: 30px;
+  font-family: 'roboto';
+  color: #ffffff;
+  margin-bottom: 20px;
+  margin-top: 40px;
+}
+
+@media screen and (max-width: 767px) {
+  .action-movies-text {
+    font-size: 20px;
+    font-family: 'roboto';
+    color: #ffffff;
+  }
+}
